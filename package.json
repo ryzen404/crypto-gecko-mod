@@ -1,0 +1,20 @@
+{
+  "name": "crypto-gecko-mod",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CryptoPulse is a modern CoinGecko-inspired crypto market dashboard with live prices, watchlist, sparkline charts, market stats, and responsive UI — ready for Vercel deployment.",
+  "scripts": {
+    "dev": "next dev -H 0.0.0.0",
+    "build": "next build",
+    "start": "next start -H 0.0.0.0",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "lucide-react": "latest",
+    "recharts": "latest"
+  },
+  "devDependencies": {}
+}
